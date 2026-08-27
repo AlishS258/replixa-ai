@@ -1,36 +1,153 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✦ Replixa AI
 
-## Getting Started
+> AI-powered reply assistant that helps you write better messages in seconds.
 
-First, run the development server:
+Replixa AI transforms emails, DMs, and everyday messages into polished replies using AI. Choose a tone, generate a response, improve it, copy it, or save it as a reusable template.
+
+## ✨ Features
+
+* 🤖 AI-powered reply generation
+* 🎭 Multiple tones: Professional, Friendly, Polite, Confident, Short
+* ✨ Improve generated replies
+* 📋 One-click copy
+* 📚 Save and reuse custom templates
+* 🗑️ Delete individual templates
+* 🧹 Clear all saved templates
+* ⚡ Quick reply templates
+* 💾 LocalStorage template persistence
+* 📱 Responsive design
+* 🎨 Clean, modern light-theme UI
+
+## 🛠️ Tech Stack
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* Google Gemini API
+* LocalStorage
+
+## 🧠 How It Works
+
+```text
+Message
+   ↓
+Choose Tone
+   ↓
+Replixa AI
+   ↓
+Google Gemini
+   ↓
+Generated Reply
+   ↓
+Copy / Improve / Save
+```
+
+## 📂 Project Structure
+
+```text
+replixa-ai/
+│
+├── src/
+│   └── app/
+│       ├── api/
+│       │   └── generate/
+│       │       └── route.ts
+│       ├── page.tsx
+│       ├── layout.tsx
+│       └── globals.css
+│
+├── public/
+├── .env.local
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
+```
+
+## ⚙️ Getting Started
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Add environment variable
+
+Create `.env.local`:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+> Never commit your `.env.local` file or expose your API key publicly.
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎯 Use Cases
 
-## Learn More
+Replixa AI can help with:
 
-To learn more about Next.js, take a look at the following resources:
+* 📧 Professional emails
+* 💼 Client communication
+* 🤝 Business follow-ups
+* 📅 Meeting confirmations
+* 🙏 Thank-you messages
+* 💬 Social media replies
+* 📩 Customer responses
+* ⚡ Everyday communication
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Future Improvements
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* User authentication
+* Cloud template storage
+* Gmail integration
+* Outlook integration
+* LinkedIn reply generation
+* Reply history
+* Multiple language support
+* Custom tones
+* Chrome extension
 
-## Deploy on Vercel
+## 🧩 What I Learned
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Next.js App Router
+* React state management
+* TypeScript
+* API routes
+* Gemini API integration
+* Environment variables
+* Tailwind CSS
+* LocalStorage
+* Async API requests
+* Error handling
+* Responsive UI development
+* AI application development
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌐 Live Demo
+
+Coming soon.
+
+## 👩‍💻 Author
+
+**Alishba Azhar**
+
+AI Developer | Next.js | TypeScript | AI Applications
+
+GitHub: **AlishS258**
+
+## 📄 License
+
+This project is licensed under the MIT License.
